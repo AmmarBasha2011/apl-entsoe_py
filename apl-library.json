@@ -1,20 +1,20 @@
 {
-  "name": "entsoe_py",
-  "package": "entsoe-py",
-  "version": "1.0.0",
-  "title": "مكتبة entsoe_py — مكتبة entsoe للغة APL للغة APL",
-  "description": "مكتبة entsoe للغة APL. كلمات عربية للغة APL تلف حزمة entsoe.",
-  "entry": "entsoe_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "entsoe-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "entsoe_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-entsoe_py"
+ "name": "entsoe_py",
+ "package": "entsoe-py",
+ "version": "1.0.0",
+ "title": "مكتبة entsoe_py للغة APL",
+ "description": "مكتبة entsoe للغة APL. كلمات عربية للغة APL تلف حزمة entsoe.",
+ "entry": "entsoe_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "entsoe-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "entsoe_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-entsoe_py"
 }
